@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HeroMask GenAI",
+  "description": "Transform your selfies into superhero portraits using Gemini 2.5 Flash Image generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
